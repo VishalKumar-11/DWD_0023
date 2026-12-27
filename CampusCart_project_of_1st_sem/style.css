@@ -1,0 +1,74 @@
+*{box-sizing:border-box}
+body{margin:0;color:#16254a;font:16px/1.5 Arial,sans-serif}
+.wrap{width:min(1140px,92%);margin:auto}
+.bar,nav,.actions,.row,.team,.hero{display:flex;align-items:center;gap:20px}
+.bar,.row,.hero{justify-content:space-between}
+.bar{min-height:84px}
+button,a,select{cursor:pointer;color:inherit;font:inherit;text-decoration:none;font-weight:600}
+button{border:none;background:none;padding:0}
+button:hover,a:hover{color:#2349d8}
+.brand{display:inline-flex;gap:9px;align-items:center;font-size:23px;letter-spacing:-1px;font-weight:800}
+nav,.actions{font-size:15px}
+.primary,.light{display:inline-block;padding:12px 19px;border-radius:11px;background:#2349d8;color:white}
+.primary:hover{background:#142e9e;color:white}
+.light{background:white;color:#17284f;margin-left:6px}
+#count{background:white;color:#2349d8;padding:3px 7px;border-radius:50%}
+.toggle{display:none}
+.hero{background:#e5efff;border-radius:26px;padding:36px 5%;overflow:hidden}
+.hero svg{width:48%}
+.hero div{max-width:450px}
+small{color:#2044ca;font-weight:bold;letter-spacing:2px}
+h1{font-size:clamp(48px,6vw,82px);letter-spacing:-.06em;line-height:.98;margin:17px 0}
+h1 span,dt,dialog a{color:#2349d8}
+.hero p{font-size:18px;color:#475978;margin:18px 0 24px}
+section{margin-bottom:42px}
+h2{margin:0 0 20px;font-size:30px;letter-spacing:-1px}
+.row{margin-bottom:20px}
+.row h2{margin:0}
+select,input,textarea{border:1px solid #d7deee;padding:10px;border-radius:9px;background:white;font:inherit;color:inherit}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+article img{display:block;width:100%;border-radius:18px}
+article h3{font-size:17px;margin:14px 0 3px}
+article button{float:right;border-radius:50%;width:38px;height:38px;background:#edf2ff;color:#2349d8;font-size:23px;margin-top:14px}
+article button:hover{background:#2349d8;color:white}
+article p{margin:0}
+article:after{content:"";display:block;clear:both}
+.team{justify-content:center;flex-wrap:wrap}
+.team article{display:flex;flex-direction:column;align-items:center;flex:1;min-width:220px;padding:24px;background:#f5f7fc;border-radius:18px}
+.team b{display:grid;place-items:center;border-radius:50%;background:#2349d8;color:white;width:60px;height:60px;margin-bottom:12px}
+footer{padding:22px 0;border-top:1px solid #ddd}
+footer a{float:right}
+dialog{width:min(510px,95%);max-height:88vh;border:0;border-radius:20px;color:inherit;padding:28px}
+dialog::backdrop{background:#0e193b88}
+.close{float:right;font-size:26px}
+label,output{display:block;margin:12px 0}
+label>*{display:block;width:100%}
+output{color:#205860}
+table{border-collapse:collapse;width:100%;font-size:14px}
+td,th{border:1px solid #c5d4e7;padding:6px;text-align:center}
+th{background:#edf2ff}
+caption{margin-bottom:12px}
+iframe{width:100%;aspect-ratio:16/9;border:0}
+audio{max-width:100%}
+@media(max-width:1024px){
+.grid{grid-template-columns:repeat(2,1fr)}
+.bar{flex-wrap:wrap;padding:15px 0;gap:10px}
+.toggle{display:block;font-size:25px}
+nav,.actions{display:none;width:100%}
+.bar.open nav,.bar.open .actions{display:flex;justify-content:center;padding:10px}
+.hero{padding:26px 4%}
+.hero svg{width:42%}
+}
+@media(max-width:760px){
+.hero,nav{flex-direction:column}
+.hero svg{width:85%;max-width:340px}
+.hero div{max-width:none}
+.hero p{font-size:16px}
+.primary,.light{padding:11px;font-size:14px}
+h2{font-size:23px}
+.row{gap:6px}
+.row select{font-size:13px}
+dialog{padding:16px}
+td,th{padding:3px;font-size:12px}
+}
+@media(max-width:600px){.grid{grid-template-columns:1fr}}
