@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hamburger menu</title>
+<style>
+body { margin: 0; min-height: 100vh; }
+header { background: #222; color: white; padding: 1rem 2vw;
+         display: flex; align-items: center; justify-content: space-between;
+         flex-direction: row; gap: 1rem; flex-wrap: wrap; }
+.logo { display: block; font-size: 1.5rem; }
+nav { display: flex; flex-direction: column; align-items: center;
+      gap: 1em; }
+a { display: inline-block; color: white; text-decoration: none; }
+a:hover { text-decoration: underline; }
+.actions a { float: left; margin: 0 0.5em; font-weight: bold; }
+.actions::after { content: ""; display: block; clear: both; }
+span { display: inline; }
+main { width: 96%; margin: 1rem auto; }
+h1, p { margin: 0; }
+#toggle { position: absolute; opacity: 0; width: 1px; height: 1px; }
+label { cursor: pointer; font-size: 1.6rem; padding: 0 8px; }
+#toggle:focus-visible + label { outline: 2px solid white; }
+nav, .actions { display: none; width: 100%; }
+#toggle:checked ~ nav, #toggle:checked ~ .actions {
+  display: flex; justify-content: center; animation: drop 0.2s;
+}
+@keyframes drop { from { transform: translateY(-8px); opacity: 0; } }
+@media (min-width: 701px) {
+  header { flex-direction: row; }
+  nav { flex-direction: row; }
+  label, #toggle { display: none; }
+  header nav, header .actions { display: flex; }
+  header > nav, header > .actions { width: auto; }
+}
+</style>
+</head>
+<body>
+<header>
+  <strong class="logo">ShopEasy</strong>
+  <input id="toggle" type="checkbox" aria-label="Toggle menu">
+  <label for="toggle">&#9776;</label>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="exp9.html">Products</a>
+    <a href="#categories">Categories</a>
+    <a href="exp6.html">Deals</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="actions">
+    <a href="#cart">Cart <span>&#128722;</span></a>
+    <a href="#login">Login</a>
+  </div>
+</header>
+<main id="home">
+  <h1>Welcome to ShopEasy!</h1>
+  <p>Your one-stop destination for all shopping needs.</p>
+</main>
+</body>
+</html>
