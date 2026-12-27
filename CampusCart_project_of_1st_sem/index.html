@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CampusCart • Student Hub</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- Experiments 7 and 10: navigation -->
+<header><div class="wrap bar">
+<a class="brand" href="#home"><svg width="37" height="37" viewBox="0 0 40 40" fill="none" stroke="white" stroke-width="2.4"><rect width="40" height="40" rx="12" fill="#2349d8" stroke="none"/><path d="M8 14l12-5 12 5-12 5zM12 16l2 10h13l2-10M16 30h1m7 0h1"/></svg>CampusCart</a>
+<button class="toggle" aria-expanded="false" aria-label="Menu">☰</button>
+<nav><a href="#shop">Shop</a><button data-open="course">Courses</button><button data-open="schedule">Timetable</button><button data-open="news">News</button><button data-open="stay">Book a room</button></nav>
+<div class="actions"><button data-open="join">Register</button><button class="primary" data-open="cart">Cart &nbsp;<b id="count">0</b></button></div>
+</div></header>
+<main id="home" class="wrap">
+<section class="hero">
+<div><small>✦ &nbsp; THE STUDENT STORE</small>
+<h1>Ready for<br>campus<span>?</span></h1>
+<p>Find your class schedule, plan your stay and pick up everyday essentials.</p>
+<a href="#shop" class="primary">Shop essentials &nbsp; ↓</a>
+<button data-open="schedule" class="light">View timetable</button></div>
+<svg viewBox="0 0 520 360" role="img" aria-label="Illustration of a college clock tower, trees and a sunny sky">
+<circle cx="288" cy="207" r="165" fill="#ffcf44"/>
+<g stroke="#182856" stroke-linejoin="round" stroke-width="4">
+<path fill="white" d="M45 113q-1-21 23-21 16-43 49-9 32-5 34 30ZM355 81q0-19 21-18 16-36 44-7 29-3 29 25Z"/>
+<path fill="#ff794f" d="M87 215l27-57h310l30 57Z"/>
+<path fill="#fff7dd" d="M98 209h346v125H98z"/>
+<path fill="#4466eb" d="M231 186V98h80v88M218 98l53-57 53 57z"/>
+<path d="M271 46V8l45 12-45 12" fill="#ff794f"/>
+<circle cx="271" cy="133" r="24" fill="white"/><path d="M271 117v16l12 6" fill="none"/>
+<path fill="#fff" d="M190 209h162v125H190zM173 210l98-55 98 55z"/>
+<path d="M242 334v-62a29 29 0 0 1 58 0v62z" fill="#2447c9"/>
+<path d="M271 246v87M207 225v100m126 0V225"/>
+<path d="M117 230h19v30h-19zM152 230h19v30h-19zM372 230h19v30h-19zM407 230h19v30h-19z" fill="#93ccff" id="windows"/><use href="#windows" y="47"/>
+<g id="tree"><path d="M81 312c-88 0-17-163 9-118 30 44 59 118-9 118Z" fill="#2ab889"/><path d="M81 335v-86m0 40-18-20"/></g>
+<use href="#tree" x="378"/><path d="M21 335h483"/><path d="M175 335h193l15 20H160z" fill="white"/>
+</g></svg>
+</section>
+<!-- Experiments 6 and 9: product cards -->
+<section id="shop"><div class="row"><h2>Campus essentials</h2>
+<select id="filter" aria-label="Filter products"><option>All products</option><option>Accessories</option><option>Clothing</option><option>Hostel</option></select></div>
+<div class="grid" id="products"></div></section>
+<!-- Experiment 8 -->
+<section><h2>Student team</h2><div class="team">
+<article><b>VK</b><strong>Vishal Kumar</strong>AIML-6 · Web design</article>
+<article><b>AR</b><strong>Asha Rani</strong>IT · Campus news</article>
+<article><b>RK</b><strong>Rohit Kumar</strong>ECE · Student support</article>
+</div></section>
+<footer>CampusCart &copy; 2026 <a href="#home">Back to top ↑</a></footer>
+</main>
+<!-- Experiment 1 -->
+<dialog id="course"><h2>Web Designing</h2>
+<p><b>25VA151</b> &middot; <i>Semester 1</i> &middot; <u>Practical curriculum</u></p>
+<ol><li>HTML basics<ul><li>Lists, text formatting &amp; multimedia</li><li>Timetables and forms</li></ul></li>
+<li>CSS layouts<ul><li>Product styling and navigation</li><li>Flexbox, Grid and media queries</li></ul></li></ol>
+<dl><dt>HTML</dt><dd>Defines the structure of a page.</dd><dt>CSS</dt><dd>Controls its appearance and layout.</dd></dl>
+<button class="primary" data-open="schedule">View timetable</button></dialog>
+<!-- Experiment 2 -->
+<dialog id="news"><h2>Campus news</h2><h3>Web lab spotlight</h3>
+<p>Explore all ten practicals in this student store. Start with the HTML lesson below, then try resizing the shop to see CSS Grid in action.</p>
+<iframe loading="lazy" title="HTML tutorial for beginners" src="https://www.youtube-nocookie.com/embed/UB1O30fR-EE" allowfullscreen></iframe>
+<a href="https://www.youtube.com/watch?v=UB1O30fR-EE" target="_blank" rel="noopener">Watch on YouTube ↗</a>
+<p>Campus bell preview</p><audio controls src="bell.wav"></audio></dialog>
+<!-- Experiment 3 -->
+<dialog id="schedule"><h2>Class timetable</h2>
+<table><caption>AIML-6 · Sample week</caption>
+<tr><th>Day</th><th>9–10</th><th>10–11</th><th>11–12</th></tr>
+<tr><th>Mon</th><td colspan="2">Web Designing<table><tr><td>A · Lab 1</td><td>B · Lab 2</td></tr></table></td><td rowspan="2">Maths</td></tr>
+<tr><th>Tue</th><td>Physics</td><td>C++</td></tr>
+<tr><th>Wed</th><td>Maths</td><td colspan="2">Physics lab</td></tr>
+<tr><th>Thu</th><td>English</td><td colspan="2">C++ lab</td></tr>
+<tr><th>Fri</th><td>Physics</td><td>Maths</td><td>EVS</td></tr></table></dialog>
+<!-- Experiments 4 and 5 -->
+<dialog id="stay"><h2>Guest room booking</h2>
+<form method="post" action="#stay">
+<label>Guest name<input required placeholder="Full name" name="guest"></label>
+<label>Guests<input type="number" name="guests" min="1" max="2" value="1" required></label>
+<label>Check-in<input name="arrival" type="date" required></label>
+<label>Check-out<input name="departure" type="date" required></label>
+<label>Room type<select name="room"><option>Standard</option><option>Deluxe</option></select></label>
+<label>Requests<textarea name="notes" placeholder="Optional"></textarea></label>
+<button class="primary">Preview booking</button> <button type="reset">Reset</button><output></output></form></dialog>
+<dialog id="join"><h2>Student registration</h2>
+<form method="post" action="#join">
+<label>Student name<input name="student" placeholder="Full name" required></label>
+<label>Email<input type="email" name="email" placeholder="student@example.com" required></label>
+<label>Section<input name="section" placeholder="AIML-6" required></label>
+<button class="primary">Check registration</button> <button type="reset">Reset</button><output></output></form></dialog>
+<dialog id="cart"><h2>Your cart</h2><div id="items"></div><button class="primary" id="continue">Continue shopping</button></dialog>
+<script src="script.js"></script>
+</body></html>
